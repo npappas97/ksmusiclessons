@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ksmusiclessons",
+  "compatibility_date": "2026-06-02",
+  "observability": {
+    "enabled": true
+  },
+  // Only public/ is served. Never point this at "." — that publishes
+  // .git/, wrangler.jsonc and anything else in the repo root.
+  "assets": {
+    "directory": "./public"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
